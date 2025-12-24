@@ -1,0 +1,15 @@
+{
+  "name": "RangTuli",
+  "short_name": "RangTuli",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d0406",
+  "theme_color": "#0d0406",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/190/190683.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
